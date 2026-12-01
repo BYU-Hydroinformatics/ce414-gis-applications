@@ -156,9 +156,9 @@ DUE = {
     # network analysis. Quiz 11 (Data Standards, Chapter 14) was dropped Oct 26 because no lecture
     # covers it, so Weeks 13 and 14 have no quiz and no reading.
     13: dict(reading=None, quiz=None, lab=12,
-             other=[("**Midterm 2 is next week**, on Weeks 8–12: read the [study guide](../study-guides/midterm-2.md) now", "opens Tuesday of Week 14 at 8:00 am")]),
+             other=[("**Midterm 2 is next week**, on Weeks 8–12: read the [study guide](../study-guides/midterm-2.md) now", "opens Tuesday of Week 14 after 10:00 am")]),
     14: dict(reading=None, quiz=None, lab=12,
-             other=[("**Midterm 2** — closed book, concept based, in the Testing Center, on Weeks 8–12 ([study guide](../study-guides/midterm-2.md))", "opens Tuesday 8:00 am and closes Thursday 9:00 pm; the Testing Center late fee starts Thursday 2:00 pm")]),
+             other=[("**Midterm 2** — closed book, concept based, in the Testing Center, on Weeks 8–12 ([study guide](../study-guides/midterm-2.md))", "opens Tuesday after 10:00 am and closes Thursday 9:00 pm; the Testing Center late fee starts Thursday 2:00 pm")]),
     15: dict(reading=None, quiz=None, lab=12,
              other=[("Peer-review stamp log: a memo listing the ten or more classmates whose work you reviewed", "Wednesday 11:59 pm"),
                     ("Course evaluation (extra credit)", "Friday 11:59 pm")]),
@@ -342,7 +342,7 @@ def index_page(weeks):
         lines.append(f"| [{w}](week-{w:02d}.md) | {WEEK_TITLES[w]} | {lab_cell} |")
     lines += ["", "## Exams", "",
               "- **Midterms 1 and 2** are closed-book, concept-based exams in the Testing Center, 100 points each. "
-              "Each opens **Tuesday at 8:00 am** and closes **Thursday at 9:00 pm** (Weeks 8 and 14); the Testing "
+              "Each opens **Tuesday at 8:00 am** (Midterm 2 this year: **after 10:00 am**) and closes **Thursday at 9:00 pm** (Weeks 8 and 14); the Testing "
               "Center charges its late fee from 2:00 pm Thursday, so go earlier. Study the readings and the "
               "quizzes. Any exception to the schedule must be approved at least one week in advance.",
               "- **The final exam** (100 points) is in class during finals week: one question, done in ArcGIS Pro "

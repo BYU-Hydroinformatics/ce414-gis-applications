@@ -1,7 +1,7 @@
 # Midterm 2 Study Guide
 
 **Midterm 2** is a closed-book, concept-based exam in the Testing Center, 100 points. It opens
-**Tuesday of Week 14 at 8:00 am** and closes **Thursday at 9:00 pm**; the Testing Center charges a
+**Tuesday of Week 14 after 10:00 am** and closes **Thursday at 9:00 pm**; the Testing Center charges a
 late fee from 2:00 pm Thursday, so go earlier. It covers **Weeks 8–12**.
 
 **Conditions.** Paper and pencil, closed book and closed notes, with no computer, phone or other

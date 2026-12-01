@@ -1,7 +1,7 @@
 # Week 14: Midterm 2 and Lab 12
 
 > [!IMPORTANT] Also this week
-> - **Midterm 2** — closed book, concept based, in the Testing Center, on Weeks 8–12 ([study guide](../study-guides/midterm-2.md)) — opens Tuesday 8:00 am and closes Thursday 9:00 pm; the Testing Center late fee starts Thursday 2:00 pm.
+> - **Midterm 2** — closed book, concept based, in the Testing Center, on Weeks 8–12 ([study guide](../study-guides/midterm-2.md)) — opens Tuesday after 10:00 am and closes Thursday 9:00 pm; the Testing Center late fee starts Thursday 2:00 pm.
 
 <div class="week-card week-card--slides" markdown>
 

@@ -21,10 +21,10 @@ Civil & Construction Engineering
 Brigham Young University
 Dr. Dan Ames
 
-<!-- Week 14 has no new lecture. Midterm 2 is open in the Testing Center Tuesday 8:00 am to Thursday 9:00 pm (late fee from Thursday 2:00 pm), and both class meetings are a Lab 12 studio: about fifteen minutes of teaching at the start, then open lab with the instructor circulating. Tuesday: is the project real, then how to record the screen and voice and post the video unlisted on YouTube, with a 20-second test. Thursday: package the project and swap packages with a classmate. Thursday is the last in-person meeting before Lab 12 is due (Thursday of Week 15); the instructor is away that week. -->
+<!-- Week 14 has no new lecture. Midterm 2 is open in the Testing Center Tuesday after 10:00 am to Thursday 9:00 pm (late fee from Thursday 2:00 pm), and both class meetings are a Lab 12 studio: about fifteen minutes of teaching at the start, then open lab with the instructor circulating. Tuesday: is the project real, then how to record the screen and voice and post the video unlisted on YouTube, with a 20-second test. Thursday: package the project and swap packages with a classmate. Thursday is the last in-person meeting before Lab 12 is due (Thursday of Week 15); the instructor is away that week. -->
 
 <!-- stamp:begin -->
-<!-- _footer: '<span>CE 414 · Week 14 — Lab 12 Studio<span class="updated">Last Updated: 2026-11-17</span></span><span>© 2026 Daniel P. Ames · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>' -->
+<!-- _footer: '<span>CE 414 · Week 14 — Lab 12 Studio<span class="updated">Last Updated: 2026-11-30</span></span><span>© 2026 Daniel P. Ames · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>' -->
 <!-- stamp:end -->
 
 ---
@@ -36,7 +36,7 @@ Dr. Dan Ames
 - **No lecture.** Both days are a **studio**: a short start, then work time with me in the room
 - **Tuesday:** is your project real, then **record** your screen and voice and **post** it unlisted on YouTube
 - **Thursday:** **package** your project and test it on a classmate's machine
-- **Midterm 2** is open in the Testing Center, Tuesday 8:00 am to Thursday 9:00 pm
+- **Midterm 2** is open in the Testing Center, Tuesday **after 10:00 am** to Thursday 9:00 pm
 - **Lab 12** is due **Thursday of Week 15** at 11:59 pm. I am away that week, so Thursday is your **last** chance to ask in person
 
 <!-- Say the last line twice. Everything that fails late (data, recording, packaging) is cheap to fix this week and expensive next week. -->
@@ -198,7 +198,7 @@ Your classmate's package opens and its maps draw, but the model stops: one **inp
 
 [Lab 12 page](https://byu-hydroinformatics.github.io/ce414-gis-applications/assignments/lab-12/)
 
-<!-- End Tuesday at the Deadlines slide too, minus the "today" line. Dates: Midterm 2's window is Tuesday December 1, 8:00 am, to Thursday December 3, 9:00 pm (Testing Center); Lab 12 is due Thursday of Week 15, December 10, the last day of classes; the instructor is away December 6-10. -->
+<!-- End Tuesday at the Deadlines slide too, minus the "today" line. Dates: Midterm 2's window is Tuesday December 1, after 10:00 am, to Thursday December 3, 9:00 pm (Testing Center); Lab 12 is due Thursday of Week 15, December 10, the last day of classes; the instructor is away December 6-10. -->
 
 ---
 

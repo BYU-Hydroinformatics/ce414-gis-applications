@@ -1,7 +1,7 @@
 # Week 13: Choose Your Own Adventure
 
 > [!IMPORTANT] Also this week
-> - **Midterm 2 is next week**, on Weeks 8–12: read the [study guide](../study-guides/midterm-2.md) now — opens Tuesday of Week 14 at 8:00 am.
+> - **Midterm 2 is next week**, on Weeks 8–12: read the [study guide](../study-guides/midterm-2.md) now — opens Tuesday of Week 14 after 10:00 am.
 
 <div class="week-card week-card--slides" markdown>
 
