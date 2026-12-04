@@ -313,7 +313,7 @@ In Lab 7 these are **given to you**. Your report says what they mean and finds *
 
 ---
 
-# An Even More Accurate, and Costly, Method
+# FEMA's Map Is 1-D Hydraulics
 
 <style scoped>.popup ul { list-style: none; padding-left: 0; margin-left: 0; } .popup li::marker { content: ""; }</style>
 
@@ -322,22 +322,23 @@ In Lab 7 these are **given to you**. Your report says what they mean and finds *
 
 Four ways to draw a flood, cheapest first:
 
-* **Bathtub**: one water elevation. Right for a lake
-* **HAND**: one depth above the river. Lab 7
-* **1-D hydraulics** (HEC-RAS): a water surface at each **cross-section**. FEMA's map; months per river
-* **2-D hydraulics**: **depth and velocity** in every cell of a mesh. Days of computing per flood
+* Bathtub: one water elevation. Right for a lake
+* HAND: one depth above the river. Lab 7
+* **1-D hydraulics** (HEC-RAS): a water surface at each cross-section. This is **FEMA's map**: months of work per river
+* 2-D hydraulics: depth and velocity in every cell of a mesh. A step beyond FEMA's map; days of computing per flood
 
 </div>
 <div class="popup">
 
 ![w:500](images/fl-fema-xs.png)
+<span style="font-size: 0.6em;">FEMA's 1-D model: a water surface at each cross-section</span>
 
-* ![w:500](images/fl-2d-hydraulics.png)
+* ![w:340](images/fl-2d-hydraulics.png)<br><span style="font-size: 0.6em;">A 2-D model: depth and flow paths across a mesh</span>
 
 </div>
 </div>
 
-<!-- Click through the ladder. Top right: FEMA NFHL cross-section lines for Utah County (effective June 23, 2026; WSEL_REG and STRMBED_EL, converted from feet NAVD 88), sampled against the Lab 7 5 m lidar DEM: 43 sections in the Lab 7 reach, a median 100-year depth of 1.8 m over the 42 with a riverine water surface (one, near Utah Lake, carries -8888 because the lake controls it); depths 1.5 to 2.1 m. Section T shows the lidar channel bottom sitting above FEMA's streambed (lidar cannot see under water). HEC-RAS 1-D computes the water surface section by section from the cross-sections, roughness and bridges. The last click brings up a 2-D model result: particle traces over a depth layer from the HEC-RAS 2D User's Manual (U.S. Army Corps of Engineers, public domain); HEC-RAS 2D and Delft3D are common 2-D models. The ladder is accuracy against cost: a bathtub is a minute, HAND an hour, a 1-D FEMA study months and a 2-D model days of computer time per flood; each step adds physics the one below leaves out (slope, then velocity and storage, then two-dimensional flow across the floodplain). Ask which one a city should use to decide where to sandbag tonight, and which one to decide where to let a developer build. -->
+<!-- Click through the ladder. Say it plainly before the last click: FEMA's floodplain on the Provo River is the 1-D model, computed at the cross-sections in the top picture; the 2-D picture that appears last is the next, costlier step, not what FEMA used here. Students who remember only "the most accurate method" tend to file FEMA under 2-D. Top right: FEMA NFHL cross-section lines for Utah County (effective June 23, 2026; WSEL_REG and STRMBED_EL, converted from feet NAVD 88), sampled against the Lab 7 5 m lidar DEM: 43 sections in the Lab 7 reach, a median 100-year depth of 1.8 m over the 42 with a riverine water surface (one, near Utah Lake, carries -8888 because the lake controls it); depths 1.5 to 2.1 m. Section T shows the lidar channel bottom sitting above FEMA's streambed (lidar cannot see under water). HEC-RAS 1-D computes the water surface section by section from the cross-sections, roughness and bridges. The last click brings up a 2-D model result: particle traces over a depth layer from the HEC-RAS 2D User's Manual (U.S. Army Corps of Engineers, public domain); HEC-RAS 2D and Delft3D are common 2-D models. The ladder is accuracy against cost: a bathtub is a minute, HAND an hour, a 1-D FEMA study months and a 2-D model days of computer time per flood; each step adds physics the one below leaves out (slope, then velocity and storage, then two-dimensional flow across the floodplain). Ask which one a city should use to decide where to sandbag tonight, and which one to decide where to let a developer build. -->
 
 ---
 
